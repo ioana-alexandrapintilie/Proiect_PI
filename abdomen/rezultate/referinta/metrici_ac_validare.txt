@@ -1,0 +1,8 @@
+sursa=referinta
+parte=validare
+imagini_evaluate=94
+imagini_fara_rezultat=0
+mae_mm=0.20
+eroare_medie_cu_semn_mm=-0.06
+eroare_procentuala_medie=0.11
+eroare_maxima_mm=1.55
